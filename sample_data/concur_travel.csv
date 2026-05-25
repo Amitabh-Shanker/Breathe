@@ -1,0 +1,29 @@
+Report ID,Employee ID,Employee Name,Department,Expense Type,Travel Date,Departure,Arrival,Distance,Distance Unit,Class,Carrier,Vendor,Nights,Amount,Currency
+RPT-2024-001,EMP-1001,Sarah Chen,Engineering,AIRFARE,2024-01-15,LHR,JFK,,km,Economy,British Airways,,1250.00,USD
+RPT-2024-001,EMP-1001,Sarah Chen,Engineering,HOTEL,2024-01-15,,,,,,,,4,350.00,USD
+RPT-2024-001,EMP-1001,Sarah Chen,Engineering,GROUND_TRANSPORT,2024-01-15,JFK,,45,km,,,Uber,,85.00,USD
+RPT-2024-002,EMP-1002,Marcus Obi,Sales,AIRFARE,2024-01-18,LHR,SIN,,km,Business,Singapore Airlines,,4200.00,GBP
+RPT-2024-002,EMP-1002,Marcus Obi,Sales,HOTEL,2024-01-18,,,,,,,,3,480.00,SGD
+RPT-2024-003,EMP-1003,Priya Sharma,Finance,AIRFARE,2024-01-22,LHR,CDG,,km,Economy,Eurostar,,180.00,GBP
+RPT-2024-003,EMP-1003,Priya Sharma,Finance,HOTEL,2024-01-22,,,,,,,,2,210.00,EUR
+RPT-2024-004,EMP-1004,James Holloway,Operations,AIRFARE,2024-02-05,MAN,AMS,,km,Economy,KLM,,320.00,GBP
+RPT-2024-004,EMP-1004,James Holloway,Operations,AIRFARE,2024-02-07,AMS,MAN,,km,Economy,KLM,,320.00,GBP
+RPT-2024-005,EMP-1005,Yuki Tanaka,Engineering,AIRFARE,2024-02-10,LHR,NRT,,km,Economy,Japan Airlines,,1800.00,USD
+RPT-2024-005,EMP-1005,Yuki Tanaka,Engineering,HOTEL,2024-02-10,,,,,,,,5,650.00,JPY
+RPT-2024-006,EMP-1001,Sarah Chen,Engineering,AIRFARE,2024-02-20,JFK,LHR,,km,Economy,American Airlines,,1100.00,USD
+RPT-2024-006,EMP-1001,Sarah Chen,Engineering,GROUND_TRANSPORT,2024-02-20,,,32,km,,,Heathrow Express,,37.00,GBP
+RPT-2024-007,EMP-1006,David Kimura,Marketing,AIRFARE,2024-03-04,LHR,DXB,,km,Business,Emirates,,2800.00,GBP
+RPT-2024-007,EMP-1006,David Kimura,Marketing,HOTEL,2024-03-04,,,,,,,,3,950.00,AED
+RPT-2024-008,EMP-1007,Amara Diallo,HR,GROUND_TRANSPORT,2024-03-08,,,28,km,,Hertz,Hertz,,145.00,GBP
+RPT-2024-009,EMP-1003,Priya Sharma,Finance,AIRFARE,2024-03-15,LHR,BOM,,km,Economy,Air India,,1400.00,GBP
+RPT-2024-009,EMP-1003,Priya Sharma,Finance,HOTEL,2024-03-15,,,,,,,,4,380.00,USD
+RPT-2024-010,EMP-1008,Tom Eriksen,Sales,AIRFARE,2024-03-20,LHR,LAX,,km,Economy,Virgin Atlantic,,1950.00,GBP
+RPT-2024-010,EMP-1008,Tom Eriksen,Sales,HOTEL,2024-03-20,,,,,,,,5,420.00,USD
+RPT-2024-010,EMP-1008,Tom Eriksen,Sales,GROUND_TRANSPORT,2024-03-20,LAX,,120,miles,,Enterprise,Enterprise,,310.00,USD
+RPT-2024-011,EMP-1002,Marcus Obi,Sales,AIRFARE,2024-04-02,SIN,HKG,,km,Business,Cathay Pacific,,1800.00,SGD
+RPT-2024-011,EMP-1002,Marcus Obi,Sales,HOTEL,2024-04-02,,,,,,,,2,950.00,HKD
+RPT-2024-012,EMP-1009,Lisa Park,Engineering,AIRFARE,2024-04-10,LHR,ICN,,km,Economy,Korean Air,,2100.00,GBP
+RPT-2024-012,EMP-1009,Lisa Park,Engineering,HOTEL,2024-04-10,,,,,,,,4,480.00,KRW
+RPT-2024-013,EMP-1010,Ben Carter,Operations,GROUND_TRANSPORT,2024-04-15,,,55,km,TAXI,Uber,Uber,,92.00,GBP
+RPT-2024-014,EMP-1004,James Holloway,Operations,AIRFARE,2024-04-22,LHR,GRU,,km,Economy,LATAM,,2600.00,GBP
+RPT-2024-014,EMP-1004,James Holloway,Operations,HOTEL,2024-04-22,,,,,,,,5,520.00,USD
